@@ -1,0 +1,16 @@
+# Connect server runtime dependencies (Python 3.12+; tested with 3.13)
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+SQLAlchemy==2.1.6
+alembic==1.20.1
+pydantic==2.14.2
+psycopg[binary]==3.3.7
+httpx==0.28.1
+phonenumbers==9.0.42
+pillow==13.0.0
+python-dotenv==1.2.4
+# IANA time zones for focus schedules (Windows / slim images have no system tz database)
+tzdata==2026.6
+# only needed for BLOB_BACKEND=s3
+boto3==1.43.123
+segno==1.6.6  # QR codes on the pages of a home server
